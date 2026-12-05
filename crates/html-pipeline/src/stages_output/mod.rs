@@ -31,7 +31,7 @@ pub use markdown::{
 pub use pagination::{
     Pagination, PaginationGroup, PaginationLine, PaginationPosition, PaginationTarget,
 };
-pub use reading::{ReadingFragment, ReadingPage, ReadingTarget};
+pub use reading::{ReadingFragment, ReadingPage, ReadingStream, ReadingTarget};
 pub use search::{
     SourceTextMatch, SourceTextMatches, TextPatternError, TextPatternMatch, TextPatternMatcher,
     TextSearchOptions, find_text_matches, text_matches,

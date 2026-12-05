@@ -2,7 +2,7 @@
 //! traverses pages and preserves whole words within the requested source range.
 //! Synthesis chunking and target queries use [`crate::layout::RenderAddressingView`].
 //! Playback and following the active passage belong to the host.
-pub use html_pipeline::engine::{ReadingFragment, ReadingTarget};
+pub use html_pipeline::engine::{ReadingFragment, ReadingStream, ReadingTarget};
 
 /// Where forward page traversal begins for a reading request.
 #[derive(Clone, Copy, Debug)]
